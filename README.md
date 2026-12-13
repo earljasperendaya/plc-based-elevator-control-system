@@ -180,7 +180,7 @@ The following screenshots showcase the HMI screens and interactive features deve
 
 <!-- Insert your GT Designer3 HMI screenshots below -->
 
-![Elevator Base Screen](Images/HMI_Screens/Base_Screen.png)
+![Elevator Base Screen](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/0ba2667b456bef0bce9138285b6b36d780b14826/images/HMI%20Screenshots/Elevator%20Base%20Screen.png)
 
 *Figure 4. Base Screen showing the elevator interior, floor display, and passenger animations.*
 
