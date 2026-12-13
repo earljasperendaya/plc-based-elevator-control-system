@@ -148,6 +148,32 @@ The ladder logic was designed to manage the elevator's simulated operation, incl
 
 The following screenshots provide a visual reference of the PLC program and its implementation.
 
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180140.png
+)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180205.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180225.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180259.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180324.png
+)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180346.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180414.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180440.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180459.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180524.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180547.png)
+
+![Elevator PLC Ladder](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/f55356d897d1bc73997617e5c2d907137e1087a0/images/PLC%20Ladder%20Logic%20Screenshots/Screenshot%202026-11-07%20180609.png)
+
 ### 2. HMI Design – GT Designer3
 
 The following screenshots showcase the HMI screens and interactive features developed using GT Designer3.
