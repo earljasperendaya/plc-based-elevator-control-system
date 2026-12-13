@@ -192,7 +192,7 @@ The following screenshots showcase the HMI screens and interactive features deve
 
 *Figure 6. Second Window Screen displaying elevator position and floor indicators.*
 
-![Fire Alarm Simulation](Images/HMI_Screens/Fire_Alarm_Simulation.png)
+![Fire Alarm Simulation](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/745a1bec3283f007fb9da25eef8a81114174e99e/images/HMI%20Screenshots/Fire%20Alarm%20Simulation.png)
 
 *Figure 7. Simulated fire incident with passenger animations and sound effects.*
 
