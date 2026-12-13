@@ -184,7 +184,7 @@ The following screenshots showcase the HMI screens and interactive features deve
 
 *Figure 4. Base Screen showing the elevator interior, floor display, and passenger animations.*
 
-![Elevator Control Panel](Images/HMI_Screens/Control_Panel.png)
+![Elevator Control Panel](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/187c5febfcf4af8ab7dc15de35ce0b92b22fd8be/images/HMI%20Screenshots/Elevator%20Control%20Panel.png)
 
 *Figure 5. First Window Screen featuring floor selection, door controls, and alarm functions.*
 
