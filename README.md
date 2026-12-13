@@ -135,3 +135,89 @@ This screen provides a visual representation of the elevator's current location 
 The HMI includes background music, alarm sounds, and a fire sound effect to improve the simulation experience. However, the GT Designer3 sound function used in the project handles only one sound at a time.
 
 To manage sound playback, the operator must turn off the background music using the BG MUSIC (OFF) button before another sound can be played. This allows the alarm and fire sound effects to be used without competing with the background music.
+
+## PLC and HMI Implementation
+
+This section presents selected screenshots from the PLC ladder logic program developed in Mitsubishi GX Works2 and the interactive HMI designed using GT Designer3.
+
+### 1. PLC Ladder Logic – Mitsubishi GX Works2
+
+The following screenshots show selected portions of the PLC program, highlighting the elevator's floor positioning logic, destination selection, movement control, and other programmed functions.
+
+<!-- Insert your GX Works2 ladder logic screenshots below -->
+
+![Elevator PLC Ladder Logic](Images/PLC_Ladder_Logic/Main_Movement_Logic.png)
+
+*Figure 1. Main elevator movement and floor positioning logic.*
+
+![Floor Selection Logic](Images/PLC_Ladder_Logic/Floor_Selection_Logic.png)
+
+*Figure 2. Floor selection and destination setting logic.*
+
+![Timer Control Logic](Images/PLC_Ladder_Logic/Timer_Control_Logic.png)
+
+*Figure 3. Timer and internal relay control logic.*
+
+### 2. HMI Design – GT Designer3
+
+The following screenshots showcase the HMI screens and interactive features developed using GT Designer3.
+
+<!-- Insert your GT Designer3 HMI screenshots below -->
+
+![Elevator Base Screen](Images/HMI_Screens/Base_Screen.png)
+
+*Figure 4. Base Screen showing the elevator interior, floor display, and passenger animations.*
+
+![Elevator Control Panel](Images/HMI_Screens/Control_Panel.png)
+
+*Figure 5. First Window Screen featuring floor selection, door controls, and alarm functions.*
+
+![Elevator Status Monitor](Images/HMI_Screens/Status_Monitor.png)
+
+*Figure 6. Second Window Screen displaying elevator position and floor indicators.*
+
+![Fire Alarm Simulation](Images/HMI_Screens/Fire_Alarm_Simulation.png)
+
+*Figure 7. Simulated fire incident with passenger animations and sound effects.*
+
+## Testing and Results
+
+The elevator control system was developed and evaluated through computer-based simulation using Mitsubishi GX Works2 and GT Designer3. Testing focused on the functionality of the PLC ladder logic, HMI controls, elevator movement simulation, and interaction between the two software environments.
+
+### Testing Procedures
+
+The following functions were evaluated during development:
+
+- **System Activation:** Checked the Start and Stop controls for enabling and halting elevator operation.
+- **Floor Selection:** Tested the ten floor selection buttons and verified that other floor buttons remained locked until the selected destination was reached.
+- **Elevator Movement:** Evaluated the use of data registers D0 and D2, together with INC and DEC instructions, to simulate upward and downward movement.
+- **Floor Position Display:** Checked the numeric floor display, directional arrows, and floor indicators during simulated movement.
+- **Door Operation:** Tested the manual Open and Close controls and their corresponding animations.
+- **Status Monitoring:** Checked the elevator's graphical movement and position indicators on the Second Window Screen.
+- **Fire Alarm Simulation:** Evaluated the fire alarm activation, passenger panic animations, fire graphic, and alarm response.
+- **Audio Functions:** Tested the background music, alarm sounds, and fire sound effect, including the required sound switching procedure.
+
+### Results and Observations
+
+The simulation demonstrated the intended coordination between the PLC ladder logic and the interactive HMI. The elevator's simulated position was controlled through data registers and movement instructions, while the HMI provided visual feedback through floor displays, directional indicators, and graphical animations.
+
+The project also demonstrated the use of interactive HMI features, including manual door controls, passenger animations, fire alarm simulation, and audio effects. Overall, the activity provided practical experience in developing and simulating a PLC-based control system with an interactive HMI.
+
+## Conclusion and Learning Experience
+
+This laboratory project provided an opportunity to strengthen my knowledge of PLC programming and HMI development, particularly using Mitsubishi GX Works2 and GT Designer3. The experience gained from the previous laboratory activity, which focused on PLC instructions, data registers, and mathematical operations, helped me develop the elevator control logic required for this project.
+
+Although the project involved PLC programming, much of the development focused on exploring the creative capabilities of GT Designer3. I learned how to use different HMI functions, import customized images, create animations, and incorporate sound effects to make the interface more interactive and visually engaging. This project also encouraged me to experiment with different design ideas and improve my work beyond the basic requirements of the activity.
+
+Overall, this experience strengthened my interest in industrial automation and HMI development. The knowledge and skills I gained will be useful in future PLC-related projects, including our capstone project, and in my future career in the engineering industry.
+
+## Future Improvements
+
+Although the project demonstrates the basic operation of a simulated elevator control system, several improvements could be considered for future development:
+
+- **Automated Door Operation:** Implement automatic door opening and closing upon reaching the selected floor, with appropriate door timing and safety conditions.
+- **Advanced Elevator Scheduling:** Introduce a more advanced floor request system that can manage multiple destination requests and optimize elevator movement.
+- **Safety Monitoring:** Incorporate simulated door obstruction detection, overload monitoring, and additional emergency conditions.
+- **Improved Emergency Handling:** Enhance the fire alarm response by introducing dedicated emergency operating sequences and clearer system status indications.
+- **Enhanced HMI Design:** Further improve the interface through additional animations, clearer status displays, and more detailed monitoring features.
+- **Physical Hardware Implementation:** Extend the project by connecting the PLC program to a physical trainer or elevator model to evaluate its operation using actual inputs and outputs.
