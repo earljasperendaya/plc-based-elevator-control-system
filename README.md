@@ -188,7 +188,7 @@ The following screenshots showcase the HMI screens and interactive features deve
 
 *Figure 5. First Window Screen featuring floor selection, door controls, and alarm functions.*
 
-![Elevator Status Monitor](Images/HMI_Screens/Status_Monitor.png)
+![Elevator Status Monitor](https://github.com/earljasperendaya/plc-based-elevator-control-system/blob/666e5b0cd1f755623152ef93147d88f5968aba3a/images/HMI%20Screenshots/Elevator%20Status%20Monitor.png)
 
 *Figure 6. Second Window Screen displaying elevator position and floor indicators.*
 
