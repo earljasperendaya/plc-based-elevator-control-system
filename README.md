@@ -142,21 +142,11 @@ This section presents selected screenshots from the PLC ladder logic program dev
 
 ### 1. PLC Ladder Logic – Mitsubishi GX Works2
 
-The following screenshots show selected portions of the PLC program, highlighting the elevator's floor positioning logic, destination selection, movement control, and other programmed functions.
+This section presents the complete PLC ladder logic program developed using Mitsubishi GX Works2 for the elevator control system. The screenshots document the programmed instructions, data register operations, floor selection, movement control, timers, internal relays, and other supporting control functions.
 
-<!-- Insert your GX Works2 ladder logic screenshots below -->
+The ladder logic was designed to manage the elevator's simulated operation, including destination selection, floor positioning, upward and downward movement, and coordination with the HMI.
 
-![Elevator PLC Ladder Logic](Images/PLC_Ladder_Logic/Main_Movement_Logic.png)
-
-*Figure 1. Main elevator movement and floor positioning logic.*
-
-![Floor Selection Logic](Images/PLC_Ladder_Logic/Floor_Selection_Logic.png)
-
-*Figure 2. Floor selection and destination setting logic.*
-
-![Timer Control Logic](Images/PLC_Ladder_Logic/Timer_Control_Logic.png)
-
-*Figure 3. Timer and internal relay control logic.*
+The following screenshots provide a visual reference of the PLC program and its implementation.
 
 ### 2. HMI Design – GT Designer3
 
